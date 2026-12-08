@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="nz/nz.vcxproj" Id="b4507ab1-e97e-4315-9dfe-85bbbe2c2149" />
+</Solution>

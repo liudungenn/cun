@@ -1,0 +1,4 @@
+﻿  nz.cpp
+C:\Users\cyj\Desktop\nz\nz\nz.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+MSVCRTD.lib(exe_main.obj) : error LNK2019: 无法解析的外部符号 main，函数 "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ) 中引用了该符号
+C:\Users\cyj\Desktop\nz\x64\Debug\nz.exe : fatal error LNK1120: 1 个无法解析的外部命令
